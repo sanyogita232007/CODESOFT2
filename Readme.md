@@ -1,7 +1,6 @@
  Tic-Tac-Toe AI in C++
 
-Artificial Intelligence Internship - codesoftTask 2
-By <Sanyogita Shukla>
+Artificial Intelligence Internship - codesoftTask2 {By Sanyogita Shukla}
 
 ## About this project
 
