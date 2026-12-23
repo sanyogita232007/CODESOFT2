@@ -1,0 +1,5 @@
+game
+game.exe
+*.o
+*.exe
+.vscode/
